@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "0.15.7-tablet-workflow",
-  "apkUrl": "https://github.com/kwj8677/k10-agent-updates/releases/download/v0.15.7/k10-agent-v0.15.7.apk",
-  "sha256": "58d184453d799d2f1783dc0f203efa9ca02a5e122cb4944b62bbb3ee4da57832",
-  "signature": "MEYCIQDJE9200OK/dYf1chr/6vKjdj+QSnFWgneSuR9x3fDtcQIhANEMJyZcFZwxrfiS81tQVnEcEWS4pYuYabbJnbCsnYqJ"
+  "versionCode": 37,
+  "versionName": "0.15.15-daily-k10-code37",
+  "apkUrl": "https://github.com/kwj8677/k10-agent-updates/releases/download/v0.15.15/k10-agent-v0.15.15.apk",
+  "sha256": "e3e6c708326a9914c113cfa001cd69aea403280b07efc8bc03f24dd7daca9287",
+  "signature": "MEYCIQDMjDVakRNt5thofMLYtayNBFMbbzyQyvhOq+rFyL6aCgIhAPMBMg/XYN3hzPaZA6zLozr3Xx0YNLyU4OWnh1B/537a"
 }
